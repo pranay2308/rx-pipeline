@@ -1,0 +1,72 @@
+[
+  {
+    "id": "rx_001",
+    "noise": "medium",
+    "controlled": true,
+    "medication": "Gabapentin",
+    "patient": "Shane Ramirez"
+  },
+  {
+    "id": "rx_002",
+    "noise": "low",
+    "controlled": true,
+    "medication": "Levothyroxine",
+    "patient": "Michael Santiago"
+  },
+  {
+    "id": "rx_003",
+    "noise": "low",
+    "controlled": false,
+    "medication": "Albuterol HFA",
+    "patient": "Julie Patterson"
+  },
+  {
+    "id": "rx_004",
+    "noise": "heavy",
+    "controlled": false,
+    "medication": "Sertraline",
+    "patient": "Jose Mason"
+  },
+  {
+    "id": "rx_005",
+    "noise": "medium",
+    "controlled": false,
+    "medication": "Atorvastatin",
+    "patient": "Thomas Pierce"
+  },
+  {
+    "id": "rx_006",
+    "noise": "medium",
+    "controlled": false,
+    "medication": "Metformin",
+    "patient": "Barbara Sanchez"
+  },
+  {
+    "id": "rx_007",
+    "noise": "heavy",
+    "controlled": false,
+    "medication": "Albuterol HFA",
+    "patient": "Rachel Martin"
+  },
+  {
+    "id": "rx_008",
+    "noise": "medium",
+    "controlled": false,
+    "medication": "Atorvastatin",
+    "patient": "Robert Silva"
+  },
+  {
+    "id": "rx_009",
+    "noise": "low",
+    "controlled": false,
+    "medication": "Atorvastatin",
+    "patient": "Lisa Evans"
+  },
+  {
+    "id": "rx_010",
+    "noise": "low",
+    "controlled": false,
+    "medication": "Atorvastatin",
+    "patient": "Ann Rodriguez"
+  }
+]

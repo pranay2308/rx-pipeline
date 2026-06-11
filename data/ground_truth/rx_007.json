@@ -1,0 +1,37 @@
+{
+  "document_id": "rx_007",
+  "is_prescription": true,
+  "patient": {
+    "first_name": "Rachel",
+    "last_name": "Martin",
+    "full_name": "Rachel Martin",
+    "dob": "10/26/1983",
+    "phone": "(707) 517-0983",
+    "address": "4746 Moore Hill",
+    "city_state_zip": "North Beth, ND 08490"
+  },
+  "prescriber": {
+    "name": "Dr. James West, NP",
+    "clinic": "West Primary Care",
+    "npi": "1421976864",
+    "dea": null,
+    "address": "47317 Brent Plains Apt. 132",
+    "city_state_zip": "Tuckerborough, VI 53066",
+    "phone": "(707) 559-1564",
+    "fax": "(501) 778-8100"
+  },
+  "script": {
+    "medication_name": "Albuterol HFA",
+    "strength": "90mcg/actuation",
+    "quantity": "30",
+    "sig": "Inhale 2 puffs by mouth every 4-6 hours as needed for shortness of breath",
+    "refills": "1",
+    "days_supply": "90",
+    "written_date": "05/15/2026",
+    "daw": false
+  },
+  "meta": {
+    "controlled_substance": false,
+    "generated_at": "2026-06-10T00:23:10"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "document_id": "rx_008",
+  "is_prescription": true,
+  "patient": {
+    "first_name": "Robert",
+    "last_name": "Silva",
+    "full_name": "Robert Silva",
+    "dob": "02/08/1945",
+    "phone": "(613) 874-6336",
+    "address": "3534 Anderson Rue Suite 751",
+    "city_state_zip": "South Christineshire, CT 10103"
+  },
+  "prescriber": {
+    "name": "Dr. Julie Brown, MD",
+    "clinic": "Brown Medical Group",
+    "npi": "1878213550",
+    "dea": null,
+    "address": "820 Melissa Cliff Apt. 361",
+    "city_state_zip": "New Brooke, RI 11246",
+    "phone": "(789) 979-8309",
+    "fax": "(883) 315-4617"
+  },
+  "script": {
+    "medication_name": "Atorvastatin",
+    "strength": "10mg",
+    "quantity": "90",
+    "sig": "Take one tablet by mouth daily in the evening",
+    "refills": "2",
+    "days_supply": "90",
+    "written_date": "06/04/2026",
+    "daw": false
+  },
+  "meta": {
+    "controlled_substance": false,
+    "generated_at": "2026-06-10T00:23:10"
+  }
+}

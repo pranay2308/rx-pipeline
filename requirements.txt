@@ -1,0 +1,12 @@
+# Core pipeline dependencies
+pandas==3.0.3
+pillow==12.2.0
+pytesseract==0.3.13
+
+# Only needed to regenerate the synthetic dataset (generate_prescriptions.py)
+Faker==40.22.0
+
+# NOTE: pytesseract is a wrapper around the Tesseract OCR *binary*, which is a
+# system dependency and is NOT installed by pip. Install it separately:
+#   macOS:          brew install tesseract
+#   Debian/Ubuntu:  sudo apt-get install tesseract-ocr

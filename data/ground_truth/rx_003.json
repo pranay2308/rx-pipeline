@@ -1,0 +1,37 @@
+{
+  "document_id": "rx_003",
+  "is_prescription": true,
+  "patient": {
+    "first_name": "Julie",
+    "last_name": "Patterson",
+    "full_name": "Julie Patterson",
+    "dob": "11/11/1944",
+    "phone": "(634) 616-5605",
+    "address": "3287 Katelyn Wall Apt. 226",
+    "city_state_zip": "South Patrickmouth, NC 33454"
+  },
+  "prescriber": {
+    "name": "Dr. Jeremy Johnson, NP",
+    "clinic": "Johnson Family Medicine",
+    "npi": "1196703930",
+    "dea": null,
+    "address": "4139 Lewis Parks Suite 724",
+    "city_state_zip": "East Julie, ND 34939",
+    "phone": "(888) 476-6146",
+    "fax": "(543) 575-8398"
+  },
+  "script": {
+    "medication_name": "Albuterol HFA",
+    "strength": "90mcg/actuation",
+    "quantity": "60",
+    "sig": "Inhale 2 puffs by mouth every 4-6 hours as needed for shortness of breath",
+    "refills": "2",
+    "days_supply": "90",
+    "written_date": "05/24/2026",
+    "daw": false
+  },
+  "meta": {
+    "controlled_substance": false,
+    "generated_at": "2026-06-10T00:23:09"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "document_id": "rx_001",
+  "is_prescription": true,
+  "patient": {
+    "first_name": "Shane",
+    "last_name": "Ramirez",
+    "full_name": "Shane Ramirez",
+    "dob": "05/03/1973",
+    "phone": "(327) 587-1291",
+    "address": "65423 Garcia Light",
+    "city_state_zip": "West Melanieview, AS 06196"
+  },
+  "prescriber": {
+    "name": "Dr. Danielle Johnson, MD",
+    "clinic": "Johnson Family Medicine",
+    "npi": "1250165258",
+    "dea": "AU6319300",
+    "address": "32181 Johnson Course Apt. 389",
+    "city_state_zip": "New Jamesside, MT 29394",
+    "phone": "(552) 818-4333",
+    "fax": "(244) 947-7527"
+  },
+  "script": {
+    "medication_name": "Gabapentin",
+    "strength": "300mg",
+    "quantity": "20",
+    "sig": "Take one capsule by mouth three times daily",
+    "refills": "2",
+    "days_supply": "90",
+    "written_date": "05/01/2026",
+    "daw": false
+  },
+  "meta": {
+    "controlled_substance": true,
+    "generated_at": "2026-06-10T00:23:09"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "document_id": "rx_004",
+  "is_prescription": true,
+  "patient": {
+    "first_name": "Jose",
+    "last_name": "Mason",
+    "full_name": "Jose Mason",
+    "dob": "05/16/1955",
+    "phone": "(549) 832-1153",
+    "address": "148 Eric Track",
+    "city_state_zip": "New Stephanie, NC 00575"
+  },
+  "prescriber": {
+    "name": "Dr. Tasha Valencia, MD",
+    "clinic": "Valencia Health Partners",
+    "npi": "1988017210",
+    "dea": null,
+    "address": "184 Rodriguez Mews",
+    "city_state_zip": "South Aaron, VA 94830",
+    "phone": "(785) 442-1431",
+    "fax": "(277) 209-0220"
+  },
+  "script": {
+    "medication_name": "Sertraline",
+    "strength": "25mg",
+    "quantity": "60",
+    "sig": "Take one tablet by mouth every morning",
+    "refills": "5",
+    "days_supply": "90",
+    "written_date": "04/15/2026",
+    "daw": false
+  },
+  "meta": {
+    "controlled_substance": false,
+    "generated_at": "2026-06-10T00:23:09"
+  }
+}

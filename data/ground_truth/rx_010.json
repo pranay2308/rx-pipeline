@@ -1,0 +1,37 @@
+{
+  "document_id": "rx_010",
+  "is_prescription": true,
+  "patient": {
+    "first_name": "Ann",
+    "last_name": "Rodriguez",
+    "full_name": "Ann Rodriguez",
+    "dob": "11/01/1997",
+    "phone": "(678) 459-7563",
+    "address": "059 Russell Canyon",
+    "city_state_zip": "Michaelton, MH 47399"
+  },
+  "prescriber": {
+    "name": "Dr. John Odonnell, MD",
+    "clinic": "Odonnell Medical Group",
+    "npi": "1618753441",
+    "dea": null,
+    "address": "64005 Dana Greens",
+    "city_state_zip": "Lake Scott, VT 56558",
+    "phone": "(331) 848-5627",
+    "fax": "(974) 932-5842"
+  },
+  "script": {
+    "medication_name": "Atorvastatin",
+    "strength": "40mg",
+    "quantity": "90",
+    "sig": "Take one tablet by mouth at bedtime",
+    "refills": "5",
+    "days_supply": "30",
+    "written_date": "05/01/2026",
+    "daw": false
+  },
+  "meta": {
+    "controlled_substance": false,
+    "generated_at": "2026-06-10T00:23:10"
+  }
+}

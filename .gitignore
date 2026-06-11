@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+
+# Generated pipeline outputs (reproducible via `python run_pipeline.py`)
+results.csv
+confidence_results.csv
+extracted_outputs.json
+
+# Editor
+.vscode/
+.idea/

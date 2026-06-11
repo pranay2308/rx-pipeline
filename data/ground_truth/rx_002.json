@@ -1,0 +1,37 @@
+{
+  "document_id": "rx_002",
+  "is_prescription": true,
+  "patient": {
+    "first_name": "Michael",
+    "last_name": "Santiago",
+    "full_name": "Michael Santiago",
+    "dob": "11/12/1992",
+    "phone": "(370) 253-3912",
+    "address": "283 Steven Groves",
+    "city_state_zip": "Lake Mark, WI 07832"
+  },
+  "prescriber": {
+    "name": "Dr. Jessica Herrera, MD",
+    "clinic": "Herrera Medical Group",
+    "npi": "1331976937",
+    "dea": "YC6708418",
+    "address": "84959 Janet Cape Apt. 413",
+    "city_state_zip": "South Joshuastad, GA 49021",
+    "phone": "(396) 725-4591",
+    "fax": "(732) 224-8021"
+  },
+  "script": {
+    "medication_name": "Levothyroxine",
+    "strength": "25mcg",
+    "quantity": "90",
+    "sig": "Take one tablet by mouth daily on empty stomach 30 min before breakfast",
+    "refills": "2",
+    "days_supply": "60",
+    "written_date": "05/13/2026",
+    "daw": false
+  },
+  "meta": {
+    "controlled_substance": true,
+    "generated_at": "2026-06-10T00:23:09"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "document_id": "rx_009",
+  "is_prescription": true,
+  "patient": {
+    "first_name": "Lisa",
+    "last_name": "Evans",
+    "full_name": "Lisa Evans",
+    "dob": "12/07/1955",
+    "phone": "(541) 628-9269",
+    "address": "41182 Campbell Fords",
+    "city_state_zip": "Jamesview, NY 64533"
+  },
+  "prescriber": {
+    "name": "Dr. Amanda Wagner, MD",
+    "clinic": "Wagner Health Partners",
+    "npi": "1383684147",
+    "dea": null,
+    "address": "1354 Samuel Plains",
+    "city_state_zip": "Cherylhaven, AL 88039",
+    "phone": "(541) 206-4957",
+    "fax": "(553) 894-9088"
+  },
+  "script": {
+    "medication_name": "Atorvastatin",
+    "strength": "10mg",
+    "quantity": "60",
+    "sig": "Take one tablet by mouth at bedtime",
+    "refills": "0",
+    "days_supply": "90",
+    "written_date": "05/25/2026",
+    "daw": true
+  },
+  "meta": {
+    "controlled_substance": false,
+    "generated_at": "2026-06-10T00:23:10"
+  }
+}
